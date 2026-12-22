@@ -15,5 +15,6 @@
     <PackageVersion Include="PlantUml.Builder" Version="0.1.63" />
     <PackageVersion Include="Shouldly" Version="4.3.0" />
     <PackageVersion Include="System.Security.Cryptography.Xml" Version="9.0.20" />
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 </Project>
